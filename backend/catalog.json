@@ -1,0 +1,242 @@
+[
+  {
+    "name": "DSLR Camera",
+    "category": "Electronics",
+    "price": 500,
+    "slug": "dslr-camera"
+  },
+  {
+    "name": "Projector",
+    "category": "Electronics",
+    "price": 350,
+    "slug": "projector"
+  },
+  {
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 600,
+    "slug": "laptop"
+  },
+  {
+    "name": "Speaker",
+    "category": "Electronics",
+    "price": 300,
+    "slug": "speaker"
+  },
+  {
+    "name": "Smart TV",
+    "category": "Electronics",
+    "price": 800,
+    "slug": "smart-tv"
+  },
+  {
+    "name": "Cricket Kit",
+    "category": "Sports",
+    "price": 250,
+    "slug": "cricket-kit"
+  },
+  {
+    "name": "Badminton Racket",
+    "category": "Sports",
+    "price": 100,
+    "slug": "badminton-racket"
+  },
+  {
+    "name": "Football",
+    "category": "Sports",
+    "price": 100,
+    "slug": "football"
+  },
+  {
+    "name": "Bicycle",
+    "category": "Vehicles",
+    "price": 200,
+    "slug": "bicycle"
+  },
+  {
+    "name": "Lehenga",
+    "category": "Fashion",
+    "price": 900,
+    "slug": "lehenga"
+  },
+  {
+    "name": "Sherwani",
+    "category": "Fashion",
+    "price": 800,
+    "slug": "sherwani"
+  },
+  {
+    "name": "Jewellery Set",
+    "category": "Fashion",
+    "price": 400,
+    "slug": "jewellery-set"
+  },
+  {
+    "name": "Power Drill",
+    "category": "Tools",
+    "price": 250,
+    "slug": "power-drill"
+  },
+  {
+    "name": "Ladder",
+    "category": "Tools",
+    "price": 300,
+    "slug": "ladder"
+  },
+  {
+    "name": "Tool Kit",
+    "category": "Tools",
+    "price": 200,
+    "slug": "tool-kit"
+  },
+  {
+    "name": "Chair",
+    "category": "Furniture",
+    "price": 100,
+    "slug": "chair"
+  },
+  {
+    "name": "Table",
+    "category": "Furniture",
+    "price": 300,
+    "slug": "table"
+  },
+  {
+    "name": "Sofa",
+    "category": "Furniture",
+    "price": 1000,
+    "slug": "sofa"
+  },
+  {
+    "name": "Camping Tent",
+    "category": "Outdoors",
+    "price": 400,
+    "slug": "camping-tent"
+  },
+  {
+    "name": "Backpack",
+    "category": "Outdoors",
+    "price": 150,
+    "slug": "backpack"
+  },
+  {
+    "name": "Sleeping Bag",
+    "category": "Outdoors",
+    "price": 200,
+    "slug": "sleeping-bag"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Education",
+    "price": 100,
+    "slug": "scientific-calculator"
+  },
+  {
+    "name": "Textbooks",
+    "category": "Education",
+    "price": 100,
+    "slug": "textbooks"
+  },
+  {
+    "name": "Robotics Kit",
+    "category": "Education",
+    "price": 350,
+    "slug": "robotics-kit"
+  },
+  {
+    "name": "Party Lights",
+    "category": "Events",
+    "price": 300,
+    "slug": "party-lights"
+  },
+  {
+    "name": "Microphone",
+    "category": "Events",
+    "price": 200,
+    "slug": "microphone"
+  },
+  {
+    "name": "Decoration Set",
+    "category": "Events",
+    "price": 500,
+    "slug": "decoration-set"
+  },
+  {
+    "name": "Board Game",
+    "category": "Other",
+    "price": 150,
+    "slug": "board-game"
+  },
+  {
+    "name": "Umbrella",
+    "category": "Other",
+    "price": 80,
+    "slug": "umbrella"
+  },
+  {
+    "name": "Motorcycle",
+    "category": "Vehicles",
+    "price": 650,
+    "slug": "motorcycle"
+  },
+  {
+    "name": "Scooter",
+    "category": "Vehicles",
+    "price": 450,
+    "slug": "scooter"
+  },
+  {
+    "name": "Car",
+    "category": "Vehicles",
+    "price": 1800,
+    "slug": "car"
+  },
+  {
+    "name": "SUV",
+    "category": "Vehicles",
+    "price": 2500,
+    "slug": "suv"
+  },
+  {
+    "name": "Electric Scooter",
+    "category": "Vehicles",
+    "price": 500,
+    "slug": "electric-scooter"
+  },
+  {
+    "name": "Electric Car",
+    "category": "Vehicles",
+    "price": 2200,
+    "slug": "electric-car"
+  },
+  {
+    "name": "Van",
+    "category": "Vehicles",
+    "price": 2300,
+    "slug": "van"
+  },
+  {
+    "name": "Pickup Truck",
+    "category": "Vehicles",
+    "price": 2800,
+    "slug": "pickup-truck"
+  },
+  {
+    "name": "Auto Rickshaw",
+    "category": "Vehicles",
+    "price": 900,
+    "slug": "auto-rickshaw"
+  },
+  {
+    "name": "Electric Bicycle",
+    "category": "Vehicles",
+    "price": 350,
+    "slug": "electric-bicycle"
+  },
+  {
+    "name": "Minibus",
+    "category": "Vehicles",
+    "price": 3500,
+    "slug": "minibus"
+  }
+]
